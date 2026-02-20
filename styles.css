@@ -1,0 +1,51 @@
+body{
+    height: 100%;  
+    background-attachment: fixed;  
+    background-position: center;  
+    background-repeat: no-repeat;  
+    background-size: cover; 
+    background-image: url('images/background.png');
+}
+.head{
+    margin-top: 20px;
+    color: rgb(10, 7, 7);
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    align-items: center;
+    background-color: rgb(64, 221, 169);
+    border-radius: 10px;
+    font-family: "Play", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    max-height: fit-content;
+    max-width: 50%;
+}
+.projects{
+    margin: 80px 40px 0px 40px;
+    background-color: bisque;
+    max-width: max-content;
+    display: flex;
+    border-radius: 10px;
+}
+img{
+    display: block;
+    text-align: center;
+    margin: auto;
+    width: 360px;
+    height: 240px;
+}
+p{
+    font-family: "Play", sans-serif;
+    font-size: 7;
+    font-style: normal;
+    text-align: center;
+}
+figure{
+    justify-content: center;
+    text-align: center;
+    max-width: 360px;
+    font-family: "Play", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
